@@ -1,0 +1,52 @@
+:root{color-scheme:light dark;--more:light-dark(#0b5f8c,#072c42);--more2:light-dark(#2d82ad,#0f425e);--kopno:light-dark(#ffd152,#d9a63a);--list:light-dark(#fff,#0f3a52);--ink:light-dark(#0b2a3c,#eef7fb);--tiho:light-dark(#496374,#a9c4d2);--crta:light-dark(#cfdde5,#2a5a74);--polje:light-dark(#eef4f8,#0a3047);--crv:#d8361f;--da:light-dark(#0b7a53,#5fd6a5);--daB:light-dark(#dcf5ea,#0d4a3b);--ne:light-dark(#b3261a,#ff9d8f);--neB:light-dark(#fde5e1,#5a2226)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--more);color:var(--ink);font:500 17px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.broj{font-family:"Josefin Sans",Futura,sans-serif;font-weight:700;line-height:1.05;margin:0}
+p{margin:0}button,input{font:inherit;color:inherit}button{cursor:pointer;min-height:44px;border:0;background:none;border-radius:12px;touch-action:manipulation}
+:focus-visible{outline:3px solid #ffd152;outline-offset:2px}
+.ceka{color:#fff;padding:40px 20px}
+.dugme{background:var(--crv);color:#fff;font-weight:700;padding:12px 22px;border-radius:999px;min-height:50px}.dugme:hover{background:#bd2b16}.dugme:disabled{opacity:.45;cursor:default}
+.dugme.bledo{background:#ffffff26;color:#fff}.list .dugme.bledo{background:var(--polje);color:var(--ink)}
+/* početna */
+.pocetna{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);max-width:1240px;margin:auto;min-height:100vh}
+.mapa{position:sticky;top:0;height:100vh;max-height:860px}.mapa svg{width:100%;height:100%;display:block}
+.mapa .sused{fill:var(--more2);stroke:var(--more2);stroke-width:3}.mapa .italija{fill:var(--kopno)}.mapa .senka{fill:#00000038}
+.mapa .pruga{fill:none;stroke:#fff;stroke-width:5;stroke-dasharray:3 9;stroke-linecap:round}.mapa .pruga.dalje{opacity:.45}
+.pin{cursor:pointer}.pin text{font:700 25px "Josefin Sans",Futura,sans-serif;fill:#fff;paint-order:stroke;stroke:var(--more);stroke-width:7px;stroke-linejoin:round}.pin:focus-visible{outline:none}.pin:focus-visible .krug{stroke:#0b2a3c;stroke-width:5}.pin .krug{stroke:#fff;stroke-width:4}.pin.uskoro{cursor:default;opacity:.7}
+.desno{padding:clamp(20px,4vw,48px) clamp(16px,3vw,40px) 48px;color:#fff}
+.desno h1{font-size:clamp(36px,5vw,52px)}.uvod{margin:10px 0 20px;max-width:34em}
+.stanje{display:flex;flex-wrap:wrap;gap:8px 26px;margin-bottom:18px}.stanje b{font:700 30px/1 "Josefin Sans",sans-serif;display:block}.stanje span{font-size:15px}
+.akcije{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.karte{display:grid;gap:14px}.karta{display:grid;grid-template-columns:132px minmax(0,1fr);text-align:left;background:var(--list);color:var(--ink);border-radius:16px;overflow:hidden;padding:0;width:100%;transition:transform .15s}.karta:hover{transform:translateY(-2px)}
+.karta svg{width:100%;height:100%;min-height:112px;display:block}.karta>div{padding:14px 16px}.karta h2{font-size:25px;padding-top:4px}.karta p{font-size:15px;color:var(--tiho);line-height:1.4}
+.traka{height:8px;border-radius:9px;background:var(--crta);margin-top:9px;overflow:hidden}.traka i{display:block;height:100%;background:var(--b,var(--crv));border-radius:9px;transition:width .3s}
+.uskoroRed{font-size:15px;opacity:.9;padding:4px 2px}
+.nota{font-size:14px;margin-top:22px;opacity:.9}
+/* grad */
+.grad{background:var(--g);min-height:100vh;color:#fff}.prizor{position:relative;height:clamp(190px,32vw,340px);overflow:hidden}.prizor>svg:not(.macak){width:100%;height:100%;display:block}.prizor.nizak{height:clamp(96px,17vw,150px)}
+.prizor .macak{position:absolute;right:max(5vw,16px);bottom:-6px;height:62%;width:auto}.nizak .macak{height:86%}
+.nazad{position:absolute;left:16px;top:14px;background:#0b2a3cd9;color:#fff;padding:8px 18px;border-radius:999px;font-weight:600;z-index:1}
+.telo{max-width:900px;margin:auto;padding:26px 16px 56px}.telo h1{font-size:clamp(34px,6vw,50px)}.telo>p{margin:8px 0 22px;max-width:36em}
+.stanice{list-style:none;margin:0;padding:0;display:grid;gap:10px}.stanice button{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:4px 14px;width:100%;text-align:left;background:var(--list);color:var(--ink);padding:14px 18px;border-radius:14px}.stanice button:hover{outline:3px solid #fff}
+.stanice h3{font-size:21px;padding-top:3px}.stanice small{font-size:15px;color:var(--tiho);display:block}.zv{white-space:nowrap}.zv svg{width:23px;height:23px;fill:var(--crta)}.zv svg.ima{fill:#f0a800}
+.stanice .prica{background:#0b2a3c;color:#fff}.stanice .prica small{color:#d5e4ec}
+/* runda */
+.runda{max-width:680px;margin:auto;padding:18px 16px 40px}.runda .traka{background:#ffffff4d;margin:0 0 16px}.runda .traka i{background:#fff}
+.list{background:var(--list);color:var(--ink);border-radius:20px;padding:clamp(18px,4vw,30px);box-shadow:0 8px 0 #0003}
+.uput{color:var(--tiho);font-size:15px}.pitanje{font:700 clamp(25px,5.4vw,34px)/1.2 "Josefin Sans",sans-serif;margin:8px 0 4px;overflow-wrap:anywhere}.pitanje u{text-decoration:none;border-bottom:4px solid var(--g);padding:0 .9em}
+[data-izg]{cursor:pointer}.prevod{color:var(--tiho)}.opcije{display:grid;gap:10px;margin-top:20px}.opcije button{text-align:left;padding:13px 16px;background:var(--polje);border:2px solid var(--crta);font-weight:600}.opcije button:hover:enabled{border-color:var(--ink)}
+.opcije .tacno,.par.tacno{background:var(--daB);border-color:var(--da)!important;color:var(--da)}.opcije .netacno,.par.netacno{background:var(--neB);border-color:var(--ne)!important;color:var(--ne)}
+form{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap}form input{flex:1 1 200px;min-height:50px;padding:8px 14px;border:2px solid var(--crta);border-radius:12px;background:var(--polje);font-size:19px}
+.akc{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}.akc button{width:44px;background:var(--polje);border:1px solid var(--crta);font-weight:600}
+.odg{margin-top:18px;border-radius:14px;padding:14px 16px}.odg.da{background:var(--daB)}.odg.ne{background:var(--neB)}.odg b{font-size:19px}.odg.da b{color:var(--da)}.odg.ne b{color:var(--ne)}.odg p{margin-top:3px}.odg ul{margin:4px 0 0;padding-left:20px}.odg li{margin-top:3px}
+.dalje{margin-top:16px;display:flex;gap:10px;flex-wrap:wrap}
+.zvuk{display:inline-grid;place-items:center;width:44px;background:var(--polje);vertical-align:middle;margin-left:6px}.zvuk svg{width:22px;fill:currentColor}.zvuk.veliki{width:84px;height:84px;border-radius:50%;background:var(--g);color:#fff;margin:14px 0 0}.zvuk.veliki svg{width:38px}
+.plocice{display:flex;flex-wrap:wrap;gap:8px;min-height:56px;margin-top:16px}.plocice button{background:var(--polje);border:2px solid var(--crta);padding:6px 14px;font-weight:600}.plocice.gore{border-bottom:3px solid var(--crta);padding-bottom:10px}
+.parovi{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:18px}.par{background:var(--polje);border:2px solid var(--crta);padding:10px 8px;font-weight:600;min-height:56px;line-height:1.25}.par.izabran{border-color:var(--ink);background:var(--crta)}.par:disabled{opacity:.55;cursor:default}
+.kartica{text-align:center;padding:20px 0 6px}.kartica .pitanje{font-size:clamp(34px,8vw,50px)}.kartica .prevod{font-size:22px;min-height:33px}
+.mehur{background:var(--polje);border-radius:4px 18px 18px 18px;padding:12px 16px;margin:8px 0;max-width:92%}.mehur.ja{background:var(--g);color:#fff;border-radius:18px 4px 18px 18px;margin-left:auto;width:fit-content}.mehur small{display:block;color:var(--tiho);font-size:15px}.ispravka{font-size:15px;margin:-2px 0 10px auto;max-width:92%;width:fit-content;color:var(--ne)}.ispravka.ok{color:var(--da)}
+.kraj{text-align:center}.kraj .macak{height:150px}.kraj .zv svg{width:44px;height:44px}.kraj ul{list-style:none;padding:0;margin:18px 0;text-align:left}.kraj li{border-top:1px solid var(--crta);padding:9px 0}.kraj .dalje{justify-content:center}
+.da.macak{animation:skok .5s}.ne.macak{animation:tres .35s}@keyframes skok{40%{transform:translateY(-14px)}}@keyframes tres{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+@media(max-width:760px){.pocetna{display:block}.mapa{position:relative;height:auto;aspect-ratio:600/610;max-height:66vh;width:100%}.desno{padding-top:18px}.karta{grid-template-columns:96px minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
